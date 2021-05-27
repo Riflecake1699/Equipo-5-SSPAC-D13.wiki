@@ -78,19 +78,35 @@ Se implementarán los módulos para el contador de programa, la unidad de contro
 ### Función
 ## [Shift Left](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/ShiftL.v)
 ### Entradas
+* E - Palabra de 32 bits
 ### Salidas
+* S - Palabra de 32 bits que se recorrió a la izquierda 2 bits
 ### Función
+* Hace un corrimiento de 2 bits a la palabra de entrada
 ## [Sign Extension](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/SignExt.v)
 ### Entradas
+* E - Palabra de 16 bits
 ### Salidas
+* S - Palabra de 32 bits
 ### Función
+* Extiende la palabra de 16 bits a una de 32 bits para poder ser operada
 ## [Multiplexor](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Mux.v)
 ### Entradas
+* E1 - Palabra de 32 bits
+* E2 - Palabra de 32 bits
+* Sel - Selector de salida de 1 bit
 ### Salidas
+* S - Palabra de 32 bits E1 o E2
 ### Función
+* Concentra dos entradas en una salida, según el selector es cual entrada estará en la salida
 ## [Multiplexor de 5 bits](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Mux5bit.v)
 ### Entradas
+* E1 - Palabra de 5 bits
+* E2 - Palabra de 5 bits
+* Sel - Selector de salida de 1 bit
 ### Salidas
+* S - Palabra de 5 bits
 ### Función
+* Concentra dos entradas en una salida, según el selector es cual entrada estará en la salida
 # Diagrama del sistema
 ![Diagrama](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Diagrama_proyecto_f_1.jpg)
