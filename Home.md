@@ -1,4 +1,10 @@
-Bienvenido a la wiki del Equipo-5-SSPAC-D13!
+Bienvenido a la wiki del Equipo 5 Sección: D13
+# Integrantes
+## **_Roberto Hernandez Cano_**
+## **_Jose Angel Sevilla Varela_**
+## Objetivo
+* Realizar la implementación del “single datapath” de MIPS de 32 bits para ejecutar instrucciones tipo R.
+Se implementarán los módulos para el contador de programa, la unidad de control, la memoria de instrucciones, entre otros.
 ## [Adder](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Adder.v)
 ### Entradas
 * E1 - Operando de 32 bits 
