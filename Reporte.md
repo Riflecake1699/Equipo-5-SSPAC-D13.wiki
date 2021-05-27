@@ -9,6 +9,13 @@
 * Incrementar el tamaño de un dato mediante la replicación del bit de signo del dato original en los bits de orden alto del dato destino más largo.
 ### Dirección destino de salto
 * Dirección especificada en un salto que se convierte en la nueva dirección del contador de programas (PC) si se realiza el salto. En la arquitectura MIPS, el destino del salto viene dado por la suma del campo de desplazamiento de la instrucción y la dirección de la instrucción siguiente al salto.
+### Opcode 
+* Campo que denota la operación y formato de una instrucción.
+### Segmentación (pipelining)
+* Técnica de implementación que solapa la ejecución de múltiples instrucciones, de forma muy similar a una línea de ensamblaje.
+### Instrucción tipo R 
+* El tipo de formato de las instrucciones de tipo R (R es de tipo registro), y el número de operandos que están en una operación de este tipo que siempre se implementa en tres. Estos operadores siempre registran el modo de direccionamiento empleando, siendo así un registro.
+
 ## Objetivo
 * Realizar la implementación del “single datapath” de MIPS de 32 bits para ejecutar instrucciones tipo R.
 Se implementarán los módulos para el contador de programa, la unidad de control, la memoria de instrucciones, entre otros.
