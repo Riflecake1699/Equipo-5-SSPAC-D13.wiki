@@ -1,4 +1,4 @@
-Welcome to the Equipo-5-SSPAC-D13 wiki!
+Bienvenido a la wiki del Equipo-5-SSPAC-D13!
 ## [Adder](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Adder.v)
 ### Entradas
 * E1 - Operando de 32 bits 
@@ -23,5 +23,13 @@ Welcome to the Equipo-5-SSPAC-D13 wiki!
 * ALUOp - Viene de la unidad de control 3 bits
 ### Salida
 * Sel - Selector de 4 bits que va a la ALU
+### Función
+*Recibe la parte Func de la memoria de instrucciones y ALUOp de la unidad de control, así decide que operación mandar a la ALU
+## [Banco de Registros](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/BancReg.v)
+## [Memoria de instrucciones](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/InsMem.v)
+## [Contador de programa](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/PC.v)
+## [Unidad de Control](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/UC.v)
+## [Datapath](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Procesador.v)
+
 # Diagrama del sistema
 ![Diagrama](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Diagrama_proyecto_f_1.jpg)
