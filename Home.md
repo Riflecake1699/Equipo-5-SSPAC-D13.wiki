@@ -24,12 +24,15 @@ Bienvenido a la wiki del Equipo-5-SSPAC-D13!
 ### Salida
 * Sel - Selector de 4 bits que va a la ALU
 ### Función
-*Recibe la parte Func de la memoria de instrucciones y ALUOp de la unidad de control, así decide que operación mandar a la ALU
+* Recibe la parte Func de la memoria de instrucciones y ALUOp de la unidad de control, así decide que operación mandar a la ALU
 ## [Banco de Registros](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/BancReg.v)
 ## [Memoria de instrucciones](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/InsMem.v)
 ## [Contador de programa](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/PC.v)
 ## [Unidad de Control](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/UC.v)
 ## [Datapath](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Procesador.v)
-
+## [Shift Left](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/ShiftL.v)
+## [Sign Extension](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/SignExt.v)
+## [Multiplexor](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Mux.v)
+## [Multiplexor de 5 bits](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Mux5bit.v)
 # Diagrama del sistema
 ![Diagrama](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Diagrama_proyecto_f_1.jpg)
