@@ -122,6 +122,12 @@ Se implementarán los módulos para el contador de programa, la unidad de contro
 * S - Palabra de 5 bits
 ### Función
 * Concentra dos entradas en una salida, según el selector es cual entrada estará en la salida
+# Desarrollo
+## Resultados
+### Memoria de instrucciones
+![Memoria de instrucciones](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Memoria%20de%20instrucciones.png)
+### Banco de registros
+![Banco de registros](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Banco%20de%20registros.png)
 # Diagrama del sistema
 ![Diagrama](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Diagrama_proyecto_f_1.jpg)
 # Referencias
