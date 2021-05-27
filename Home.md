@@ -2,6 +2,17 @@ Bienvenido a la wiki del Equipo 5 Sección: D13
 # Integrantes
 ## **_Roberto Hernandez Cano_**
 ## **_Jose Angel Sevilla Varela_**
+## Introducción:
+### Camino de datos
+* Unidad funcional utilizada para operar o mantener un dato dentro de un procesador. En la implementación MIPS, los elementos del camino de datos incluyen las memorias de instrucciones y datos, el banco de registros, la unidad aritmético-lógica (ALU), y sumadores.
+### Contador de programa(PC)
+* Registro que contiene la dirección de la instrucción del programa que está siendo ejecutada.
+### Banco de registros
+* Elemento de estado que consiste en un conjunto de registros que pueden ser leídos y escritos proporcionando el identificador del registro al que se desea acceder.
+### Extensión de signo
+* Incrementar el tamaño de un dato mediante la replicación del bit de signo del dato original en los bits de orden alto del dato destino más largo.
+### Dirección destino de salto
+* Dirección especificada en un salto que se convierte en la nueva dirección del contador de programas (PC) si se realiza el salto. En la arquitectura MIPS, el destino del salto viene dado por la suma del campo de desplazamiento de la instrucción y la dirección de la instrucción siguiente al salto.
 ## Objetivo
 * Realizar la implementación del “single datapath” de MIPS de 32 bits para ejecutar instrucciones tipo R.
 Se implementarán los módulos para el contador de programa, la unidad de control, la memoria de instrucciones, entre otros.
