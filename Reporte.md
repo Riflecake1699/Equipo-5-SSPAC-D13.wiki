@@ -86,10 +86,6 @@ Se implementarán los módulos para el contador de programa, la unidad de contro
 * ALUSrc -
 * RegWrite -
 ### Función
-## [Datapath](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Procesador.v)
-### Entradas
-### Salidas
-### Función
 ## [Shift Left](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/ShiftL.v)
 ### Entradas
 * E - Palabra de 32 bits
@@ -122,6 +118,7 @@ Se implementarán los módulos para el contador de programa, la unidad de contro
 * S - Palabra de 5 bits
 ### Función
 * Concentra dos entradas en una salida, según el selector es cual entrada estará en la salida
+## [Datapath](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Procesador.v)
 # Desarrollo
 ## Resultados
 ### Memoria de instrucciones
