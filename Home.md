@@ -38,11 +38,12 @@ Se implementarán los módulos para el contador de programa, la unidad de contro
 * RR2 - Lectura de dirección 2, lee una palabra de 5 bits para encontrar una dirección del banco de registros (Este seria el $rt)
 * WriteRegister - Palabra de 5 bits, dirección donde se escribe la palabra de 32 bits que entra en WriteData (Este seria el $rd)
 * WriteData - Palabra de 32 bits de entrada, solo se guarda cuando esta activo RegEn
-* RD1 - Salida de 32 bits que va al operador 1 de la ALU
-* RD2 - Salida de 32 bits que va al operador 2 de la ALU
 * Banco - Memoria de 32 direcciones para palabras de 32 bits
 ### Salidas
+* RD1 - Salida de 32 bits que va al operador 1 de la ALU
+* RD2 - Salida de 32 bits que va al operador 2 de la ALU
 ### Función
+* Guardar los datos que se utilizan para la operación
 ## [Memoria de instrucciones](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/InsMem.v)
 ### Entradas
 ### Salidas
