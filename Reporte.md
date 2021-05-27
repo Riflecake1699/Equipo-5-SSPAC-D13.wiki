@@ -117,3 +117,10 @@ Se implementarán los módulos para el contador de programa, la unidad de contro
 * Concentra dos entradas en una salida, según el selector es cual entrada estará en la salida
 # Diagrama del sistema
 ![Diagrama](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Diagrama_proyecto_f_1.jpg)
+# Referencias
+* Patterson, D. A., & Hennessy, J. L. (2020). Computer Organization and Design MIPS Edition: The Hardware/Software Interface. Morgan Kaufmann.
+# Conclusiones
+* En mi conclusión: (Roberto)
+En resumidas cuentas, esta actividad está basada en poder dar o implementar por ciertos tiempos de reloj transmita una ejecución a la unidad encargada de hacer la administración de instrucciones para poder implementar una reacción de operaciones dentro de la unidad encargada de hacer las operaciones, lo cual esto es almacenado en un módulo de registros de datos y después de ello esto se almacena en un módulo de instrucciones.
+* En mi conclusión: (José)
+Esta fase del proyecto nos acerca a algo cercano a lo que es una arquitectura de procesador MIPS, cada vez está más cerca el final de la materia y se nota en la complejidad del trabajo. La actividad tuvo un grado de dificultad moderada, no maneje bien mi tiempo para realizarla y creo que se pudo realizar en mejor tiempo.
