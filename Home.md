@@ -46,15 +46,31 @@ Se implementarán los módulos para el contador de programa, la unidad de contro
 * Guardar los datos que se utilizan para la operación
 ## [Memoria de instrucciones](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/InsMem.v)
 ### Entradas
+* InsAd - Dirección de 32 bits de la memoria de instrucciones, viene del contador de programa
 ### Salidas
+* Ins - Instruccion de 32 bits que son 4 palabras de 8 bits de la memoria concatenados
 ### Función
+* Recibe el contador de programa para conseguir una instrucción y mandarla a la salida
 ## [Contador de programa](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/PC.v)
 ### Entradas
+* PCI - Entrada de 32 bits, múltiplo de 4 
+* CLK - Entrada de reloj
 ### Salidas
+* PCO - Salida de 32 bits, múltiplo de 4 y entrada de la memoria de instrucciones
 ### Función
+* Lleva el control de las instrucciones que se realizan en el siguiente periodo d reloj
 ## [Unidad de Control](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/UC.v)
 ### Entradas
+* OP - Entrada de 6 bits, es un fragmento de la instrucción de 32 bits, sus bits mas significativos
 ### Salidas
+* RegDst -
+* Branch -
+* MemRead - 
+* MemToReg -
+* ALUOp -
+* MemWrite -
+* ALUSrc -
+* RegWrite -
 ### Función
 ## [Datapath](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Procesador.v)
 ### Entradas
