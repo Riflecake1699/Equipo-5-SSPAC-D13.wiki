@@ -12,8 +12,8 @@ Y siendo así, tendremos la equivalencia escalonada. Y por último encontrar las
 
 ## Función del programa
 * Pasos para la ejecución: 
-1.	Lo primero que se hará declarar las incógnitas que deseas tener “2”.
-2.	Escribe los valores correspondientes a la fila y la columna Fila 1(“4,3,2”) Fila 2 (“5,3,2”).
+1.	Lo primero que se hará declarar las incógnitas que deseas tener “3”.
+2.	Escribe los valores correspondientes a la fila y la columna Fila 1(“2,-1,1,0”) Fila 2 (“1,2,-2,5”) Fila 3 ("3,-4,-3,-5").
 3.	La parte tres se acomoda de manera como una matriz, para poder ejecutar el método de gauss.
 4.	Se crea el triángulo de la matriz que fue colocada anteriormente.
 5.	Se obtiene las incógnitas de la matriz.
