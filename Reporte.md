@@ -192,5 +192,5 @@ https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=
 http://www.fdi.ucm.es/profesor/jjruz/ec-is/temas/Tema%205%20%20Repaso%20ruta%20de%20datos.pdf 
 
 * MetodoGaus. (s.f.). Obtenido de 
-http://recursostic.educacion.es/descartes/web/materiales_didacticos/sistemas_de_ecuaciones_lineales _2bcnt/metodo_de_gauss.htm
+http://recursostic.educacion.es/descartes/web/materiales_didacticos/sistemas_de_ecuaciones_lineales_2bcnt/metodo_de_gauss.htm
  
