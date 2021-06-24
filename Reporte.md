@@ -59,7 +59,7 @@ Después de una revisión de los datos precargados, corregimos códigos en los F
 
 ### Banco de registros
 
-# Diagrama del sistema
+## Diagrama del sistema
 ![Diagrama](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Diagrama_proyecto_f_1.jpg)
 ## Referencias
 * Patterson, D. A., & Hennessy, J. L. (2020). Computer Organization and Design MIPS Edition: The Hardware/Software Interface. Morgan Kaufmann.
@@ -191,4 +191,5 @@ https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=
 * Aquitectura MIPS. (s.f.). Obtenido de 
 http://www.fdi.ucm.es/profesor/jjruz/ec-is/temas/Tema%205%20%20Repaso%20ruta%20de%20datos.pdf 
 
-* MetodoGaus. (s.f.). Obtenido de http://recursostic.educacion.es/descartes/web/materiales_didacticos/sistemas_de_ecuaciones_lineales _2bcnt/metodo_de_gauss.htm 
+* MetodoGaus. (s.f.). Obtenido de 
+http://recursostic.educacion.es/descartes/web/materiales_didacticos/sistemas_de_ecuaciones_lineales _2bcnt/metodo_de_gauss.htm 
