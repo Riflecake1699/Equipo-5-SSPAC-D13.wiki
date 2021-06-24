@@ -4,10 +4,10 @@ Bienvenido a la wiki del Equipo 5 Sección: D13
 # Sección: D13
 # Proyecto Final
 # Integrantes
-## **_Roberto Hernandez Cano_**
+## **_Cano Hernández Roberto_**
 * Código de estudiante:
 220975792 
-## **_Jose Angel Sevilla Varela_**
+## **_Varela Sevilla José Angel_**
 * Código de estudiante:
 219747816
 ## **_Jiménez Estrada Hugo Armando_**
