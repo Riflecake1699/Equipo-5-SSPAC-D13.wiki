@@ -24,7 +24,7 @@ diagonal de 1’s y debajo de la diagonal haya 0’s
 
 ## Función del programa
 Pasos para la ejecución: 
-1.	Lo primero que se hará declarar las incógnitas que deseas tener “2”.
+1.	Lo primero que se hará declarar las incógnitas que deseas tener “3”.
 2.	Escribe los valores correspondientes a la fila y la columna Fila 1(“4,3,2”) Fila 2 (“5,3,2”).
 3.	La parte tres se acomoda de manera como una matriz, para poder ejecutar el método de gauss.
 4.	Se crea el triángulo de la matriz que fue colocada anteriormente.
