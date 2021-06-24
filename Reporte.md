@@ -172,5 +172,23 @@ I.
 *  Por último, pero no menos importante, concluimos con modulo que es nuevo en esta fase, un Jump, dicho modulo se encarga de agregar dos bits mas a la entrada y dejarlos salir a el nuevo conjunto por su salida. (Imagen 39.) 
 
 ## Conclusiones
-### 
+### En mi conclusión: (Martín)
+* Concluyo con el que funcionamiento del datapath es dependiendo de las instrucciones implementadas y aunque este cuente con muchos módulos no se necesitan todos para hacer funcionar cada tipo de instrucción, algunos necesitaran mas que otros. 
 
+### En mi conclusión: (Hugo)
+* Para esta fase se podría decir que fue un poco más sencilla, ya que solamente fueron implementados otros dos módulos, los cuales fueron implementados en fases anteriores, solamente que esta vez con un nuevo objetivo, se logró realizar en poco tiempo, cuestión de dos días, de ahí en más todo salió bien. 
+
+### En mi conclusión: (José)
+* Durante la implementación de esta fase hubo una que otra complicación que se pudieron solucionar, en las pruebas encontramos datos extraños en la simulación y al final se logro la implementación correcta para que el procesador lograra un funcionamiento correcto para las instrucciones de tipo R, I, J y las branch. 
+
+### En mi conclusión: (Roberto)
+* En mi conclusión está basada en cómo se fueron determinado las distintas instrucciones que al momento de ejecutarlas se fueron determinado varias localizaciones en la memoria como en el banco de registro, estás están basadas en los distintos módulos creados en las facetas anteriores que determinaron el conocimiento de creación de software con Hardware. 
+
+## Referencias
+* AprendeAProgramar. (s.f.). Obtenido de 
+https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=938:ejerciciosde-programacion-en-c-paso-de-pseudocodigo-a-codigo-bucles-condiciones-arregloscu00539f&catid=82&Itemid=210
+
+* Aquitectura MIPS. (s.f.). Obtenido de 
+http://www.fdi.ucm.es/profesor/jjruz/ec-is/temas/Tema%205%20%20Repaso%20ruta%20de%20datos.pdf 
+
+* MetodoGaus. (s.f.). Obtenido de http://recursostic.educacion.es/descartes/web/materiales_didacticos/sistemas_de_ecuaciones_lineales _2bcnt/metodo_de_gauss.htm 
