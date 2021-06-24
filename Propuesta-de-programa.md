@@ -10,14 +10,6 @@ Se hace lo mismo en la posición 1ª y 3ª para seguir eliminando términos de x
 A continuación, se eliminará la posición 2ª y 3ª para poder hacer reducción y eliminar los términos de y.
 Y siendo así, tendremos la equivalencia escalonada. Y por último encontrar las soluciones.
 
-## Función del programa
-* Pasos para la ejecución: 
-1.	Lo primero que se hará declarar las incógnitas que deseas tener “3”.
-2.	Escribe los valores correspondientes a la fila y la columna Fila 1(“2,-1,1,0”) Fila 2 (“1,2,-2,5”) Fila 3 ("3,-4,-3,-5").
-3.	La parte tres se acomoda de manera como una matriz, para poder ejecutar el método de gauss.
-4.	Se crea el triángulo de la matriz que fue colocada anteriormente.
-5.	Se obtiene las incógnitas de la matriz.
-
 ## Propuesta de código ensamblador
 * Se planea hacer un programa que pueda resolver sistemas de ecuaciones lineales
 3 x 3 como el ejemplo siguiente:
@@ -29,3 +21,11 @@ para organizar la matriz de forma que se pueda resolver por Gauss y encontrar lo
 valores de x, y, z
 Gauss requiere que se hagan reducciones en 2 ecuaciones con tal de llegar a una
 diagonal de 1’s y debajo de la diagonal haya 0’s
+
+## Función del programa
+* Pasos para la ejecución: 
+1.	Lo primero que se hará declarar las incógnitas que deseas tener “3”.
+2.	Escribe los valores correspondientes a la fila y la columna Fila 1(“2,-1,1,0”) Fila 2 (“1,2,-2,5”) Fila 3 ("3,-4,-3,-5").
+3.	La parte tres se acomoda de manera como una matriz, para poder ejecutar el método de gauss.
+4.	Se crea el triángulo de la matriz que fue colocada anteriormente.
+5.	Se obtiene las incógnitas de la matriz.
