@@ -185,10 +185,12 @@ I.
 * En mi conclusión está basada en cómo se fueron determinado las distintas instrucciones que al momento de ejecutarlas se fueron determinado varias localizaciones en la memoria como en el banco de registro, estás están basadas en los distintos módulos creados en las facetas anteriores que determinaron el conocimiento de creación de software con Hardware. 
 
 ## Referencias
-* AprendeAProgramar. (s.f.). Obtenido de 
+* AprendeAProgramar. (s.f.). Obtenido de
+ 
 https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=938:ejerciciosde-programacion-en-c-paso-de-pseudocodigo-a-codigo-bucles-condiciones-arregloscu00539f&catid=82&Itemid=210
 
-* Aquitectura MIPS. (s.f.). Obtenido de 
+* Aquitectura MIPS. (s.f.). Obtenido de
+ 
 http://www.fdi.ucm.es/profesor/jjruz/ec-is/temas/Tema%205%20%20Repaso%20ruta%20de%20datos.pdf 
 
 * MetodoGaus. (s.f.). Obtenido de 
