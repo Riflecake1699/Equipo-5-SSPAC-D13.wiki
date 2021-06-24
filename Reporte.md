@@ -73,7 +73,7 @@ Después de una revisión de los datos precargados, corregimos códigos en los F
 ### En mi conclusión: (Martin)
 * He tenido bastantes complicaciones con la simulación de los módulos, ya que, si dan valores, pero no los correctos o no hacen las operaciones, solo dejan los datos de los .txt precargados y ya no dan su función, también se me complico un poco entender la concatenación para los nuevos módulos y con la estructura de ellos, pero al final se logró. (La salida de mis sumadores no funcionaba por el nombre, cuando se lo cambie funciono). 
 
-# Fase 2 del Proyecto
+# _Fase 2 del Proyecto_
 ## Introducción:
 * Los tipos de instrucciones son de transferencia de datos, salto condicionales e instrucciones de operaciones inmediatos. (Imagen 16).
 Podremos ver lo que son las operaciones de transferencia muy comunes, la de carga y almacenamiento de una palabra. 
@@ -112,9 +112,9 @@ Y siendo así, tendremos la equivalencia escalonada. Y por último encontrar las
 * Después de una revisión de los datos precargados, corregimos códigos en los correspondientes a una función, la cual es la Sw, que marcaba mal. 
 
 ## Resultados
-## Repartición de bits de la UC:
-## Memory List:
-## Banco de Registro:
+### Repartición de bits de la UC:
+### Memory List:
+### Banco de Registro:
 
 ## Conclusiones
 ### En mi conclusión: (Martín)
@@ -129,5 +129,18 @@ Y siendo así, tendremos la equivalencia escalonada. Y por último encontrar las
 ### En mi conclusión: (Roberto)
 * En mi conclusión está basada en las distintas instrucciones de tipo i y de tipo r, siendo que estas mismas instrucciones al momento de implementarlo no fueron adaptadas de manera adecuada, provocando que varios de los resultados no salgan adecuadamente, pero esto se logró implementar más conocimiento sobre los errores. 
 
+# _Fase 3 del Proyecto_
+## Introducción
+* Las instrucciones son Una bifurcación se puede ver como un salto incondicional, es decir, la instrucción obliga a la máquina a seguir siempre el salto. 
 
+## Tipos de Instrucciones J. 
+* Jic
+* J
+* JR.
+
+## Objetivo
+* La tercera fase del proyecto este vasado en implementar pocos módulos más, y otros tantos que no se implementaran, aunque estén presentes en el Datapath, los cuales están implementados con una entrada de reloj. Además de esto se implementarán dentro de un módulo de instrucciones se ajustará para poder trabajar las instrucciones de tipo J que hacen un salto repetitivo. 
+
+## Desarrollo
+* 
 
