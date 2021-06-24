@@ -133,7 +133,7 @@ Y siendo así, tendremos la equivalencia escalonada. Y por último encontrar las
 ## Introducción
 * Las instrucciones son Una bifurcación se puede ver como un salto incondicional, es decir, la instrucción obliga a la máquina a seguir siempre el salto. 
 
-## Tipos de Instrucciones J. 
+### Tipos de Instrucciones J. 
 * Jic
 * J
 * JR.
@@ -142,5 +142,35 @@ Y siendo así, tendremos la equivalencia escalonada. Y por último encontrar las
 * La tercera fase del proyecto este vasado en implementar pocos módulos más, y otros tantos que no se implementaran, aunque estén presentes en el Datapath, los cuales están implementados con una entrada de reloj. Además de esto se implementarán dentro de un módulo de instrucciones se ajustará para poder trabajar las instrucciones de tipo J que hacen un salto repetitivo. 
 
 ## Desarrollo
-* 
+* Al momento de implementar la tercera fase del proyecto partimos de la segunda fase ya implementada, la cual ya teniendo alguno de estos módulos se comenzarán a implementar, unos quedando instanciados pero inutilizables y otros que son funcionales, logrando que las instrucciones tipo J se ejecuten de manera correcta, como lo muestra la siguiente imagen. (Imagen 28.) 
+
+* Comenzaremos a describir los módulos ya implementados, comenzamos con el PC. Modulo que sirve para dejar salir lo mismo que le entra y que hace los cambios del ciclo reloj. (imagen 29.) 
+
+* El siguiente modulo implementado en esta fase es un sumador, el cual le entran dos datos por diferentes entradas y a su salida arroja la suma de dichos datos. (imagen 30). 
+
+* El próximo modulo a implementar es la memoria de instrucciones, que es el ultimo modulo implementado para hacer el funcionamiento del ciclo Fetch.(Imagen 31). 
+
+* El siguiente modulo será el shift-left, que en esta ocasión tendrá un funcionamiento diferente, ya que, en vez de hacer un corrimiento de bits, su función es agregar dos bits a los bits totales que entran por el módulo, en este caso entran 26 bits y a su salida se arrojan 28 bits. Cabe mencionar que esos dos bits agregados, se agregan a la derecha.(Imagen 32). 
+También cabe mencionar que este archivo lleva un .mem ya precargado con los datos a implementar acerca de las instrucciones. (en este caso las tipo J). 
+
+* Continuando, el siguiente modulo implementado son los multiplexores, que en este caso su utilizaron 5, 4 desactivados y uno que, si es vital para el funcionamiento de este código, el cual le llega la entrada del sumador del ciclo Fetch y es el mismo dato el que sale. (Imagen 33). 
+
+* El siguiente modulo será un banco de registros, el cual con una memoria de datos .mem ya precargada, nos servirá como almacenamiento para dar la acción a donde guardar o leer los datos obtenidos. (imagen 34).
+
+* Nuestro próximo modulo implementado es la ALU, la unidad encargada de realizar las operaciones a la cual a través de dos entradas arroja un conjunto de bits que son una instrucción a realizar. (Imagen 35) 
+
+* El siguiente modulo mencionado es uno que en la fase 1 no había tenido protagonismo y en la fase 2 cambia, ya que guardaba un dato en su primer registro, en esta nueva fase, nuevamente será un módulo inutilizado. (Imagen 36) 
+
+* A la par de este, tenemos nuestro siguiente modulo que es una ALU Control, esta manda una señal a la ALU y desde aquí se elige y opera que instrucción arrojara. 
+(Imagen 37 y 37.1). 
+
+* Continuamos con un módulo implementado desde la fase 1, que es la unidad de control, para esta fase se tuvo que hacer una pequeña modificación, la cual fue agregar una repartición de bits para las instrucciones J en donde todo va apagado menos en un nuevo modulo no mencionado, un Jump. (imagen 38) 
+Esta seria la manera en la que se reparten los bits que entran a la unidad de control para las instrucciones tipo J. 
+En las fases anteriores mostramos como se reparten según las instrucciones tipo R o 
+I. 
+
+*  Por último, pero no menos importante, concluimos con modulo que es nuevo en esta fase, un Jump, dicho modulo se encarga de agregar dos bits mas a la entrada y dejarlos salir a el nuevo conjunto por su salida. (Imagen 39.) 
+
+## Conclusiones
+### 
 
