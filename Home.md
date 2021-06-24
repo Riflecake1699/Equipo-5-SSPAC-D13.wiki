@@ -1,5 +1,5 @@
 Bienvenido a la wiki del Equipo 5 Sección: D13
-# Materia: Seminario de Solución de Problemas de Arquitectura de Computadoras
+# Materia # Seminario de Solución de Problemas de Arquitectura de Computadoras
 # Integrantes
 ## **_Roberto Hernandez Cano_**
 * Código de estudiante:
