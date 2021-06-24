@@ -90,47 +90,42 @@ Y siendo así, tendremos la equivalencia escalonada. Y por último encontrar las
 
 ### Pseudocódigo del algoritmo "C"
 * Método de gauss 
-librerías entero main () 
-inicio  entero num, i, j, k, x, y 
-        imprimir (“SISTEMA DE ECUACIONES MÉTODO GAUSS”) 
-        imprimir (“Di cuantas incógnitas tiene: ”)         
-        leer (num) 
-        flotante matriz [num][num+1],recu [1][num+1], incog[num], aux0, aux1, aux2,  ayuda 
-         imprimir (“Introduce los valores de tu sistema de ecuaciones en la matriz”)          desde (i=0;i<num;i++) 
-         inicio 
-                 desde (j=0; j<num+1; j++)                  inicio                          imprimir (i+1, j+1)                          leer (k)                          matriz [i][j] = k                  fin fin 
-imprimir (“Tu sistema seria el siguiente”) 
-desde (i=0;i<num;i++) inicio 
-        desde (j=0;j<num+1;j++) 
-        inicio                 imprimir (matriz [i][j])         fin fin 
- 
-desde (i=0;i<num-1;i++) inicio         aux1 = matriz[i][i] 
-        desde (j=i+1;j<num;j++) 
-        inicio                 aux2 = matriz [j][i]                 desde (k=i;k<num+1;k++) 
-                inicio                         aux0= matriz [i][k]                         recu [0][k] = aux0                         aux0 =aux0*aux2*(-1)                         matriz [i][k] = aux0                         aux0 = matriz [j][k]                         aux0 = aux0*aux1*1                         matriz [j][k] = aux0 
-                 fin 
-                 desde (y=0;y<num+1;y++) 
-                 inicio 
-                          aux0 = matriz [i][y] + matriz [j][k]                           matriz [j][k] = aux0 
-                  fin 
-                  desde(x=i;x<num+1;x++) 
-                  inicio                           aux0 = recu [0][x]                             matriz [i][x] = aux0                    fin          fin fin 
-imprimir (“Tu sistema triangulado sería el siguiente”) desde (i=0;i<num;i++) inicio         desde (j=0;j<num+1;j++) 
-        inicio                 imprimir (matriz [i][j]) 
-        fin fin 
-k=1 x=0 desde(i=num-1;i>=0;i--) inicio          aux0 = matriz [i][i]          aux1 =matriz [i][i+k]          si (k==1) 
-         inicio                  aux2 = aux1/aux0                  incog [x] = aux2 
- 
-                   desde (j=num-1;j>=0;j--)                    inicio 
-                           ayuda = matriz [j][num - k]                            ayuda = ayuda * aux2 
-                           matriz [j][num-k] = ayuda                     fin                     k++                     x++ fin si no  inicio         desde (y=i;y<num;y++) 
-        inicio                  ayuda = matriz [i][y] 
-                aux1 = aux1-ayuda 
-         fin 
-         aux2 = aux1/aux0          incog[x] = aux2          desde (j=i;j>=0;j--)          inicio 
-                 ayuda = matriz [j][num-k]                  ayuda = ayuda*aux2 
-                 matriz [j][num-k] = ayuda 
-          fin           k++           x++   fin fin imprimir (“Tus incógnitas son: ”) desde (i=0;i<num;i++) inicio 
-        imprimir (i+1, incog [num-i-1]) fin 
-regresar (0) 
+Liberías
+Entero main ()
+Inicio
+      Entero  num, i, j, k, x, y
+      Imprimir ("SISTEMA DE ECUACIONES MÉTODO GAUSS")
+      Imprimir ("Di cuantas incógnitas tiene: ")
+      Leer (num)
+      Flotante matriz [num][num+1], recu[1][num+1], incog[num], aux0, aux1, aux2, ayuda
+      Imprimir ("Introduce los valores de tu sistema de ecuaciones en la matriz")
+      Desde (i=0; i<num; i++)
+      Inicio
+            Desde (j=0; j<num+1; j++)
+            Inicio
+                  Imprimir (i+1, j+1)
+                  Leer (k)
+                  Matriz [i][j] = k
+            Fin
+       Fin
+Fin
+Imprimir ("Tu sistema sería el siguiente")
+Desde (i=0; i<num; i++)
+Inicio
+      Desde (j=o; j<num+1; j++)
+      Inicio
+            Imprimir (matriz [i][j])
+      Fin
+Fin
+Desde (i=0; i<num; i++)
+Inicio
+      Aux1 = matriz[i][i]
+      Desde (j=0; j<num; j++)
+      Inicio
+            aux2 = matriz [j][i]
+            Desde (k=i; k<num; k++)
+            Inicio
+                  aux0 = matriz [i][k]
+                  recu [0][k] = aux0
+                  aux0 = aux0 * aux2 * (-1)
 
