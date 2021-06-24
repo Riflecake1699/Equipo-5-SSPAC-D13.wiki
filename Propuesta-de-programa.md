@@ -1,6 +1,5 @@
 ## Equipo 5 Sección: D13
-### Roberto Hernandez Cano
-### Jose Angel Sevilla Varela
+
 ## Propuesta de código ensamblador
 * Se planea hacer un programa que pueda resolver sistemas de ecuaciones lineales
 3 x 3 como el ejemplo siguiente:
