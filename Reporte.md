@@ -1,4 +1,4 @@
-## _Fase 1 del Proyecto_
+# _Fase 1 del Proyecto_
 ## Introducción:
 ### Procesador MIPS de 32 bits
 * Origen: En la Universidad de Standford.
@@ -18,7 +18,7 @@
 * En el apartado anterior se muestra las tablas en formato ensamblador, muestra la sintaxis que debe de seguir para poder ejecutar correctamente la instrucción a utilizar, para esta primera fase solo serán las de tipo R, agregando 2 más de las que nos dio el profesor. 
 ## Objetivo
 * Para esta primera fase del proyecto, se crearon módulos los cuales seguirán una serie de instrucciones de tipo R, las cuales abarcan desde la Suma hasta División y operadores Lógicos. En esta parte se crea una tabla en la que se muestra el formato en ensamblador, la cual es mas fácil de entender a comparación del código maquina.
-# Desarrollo
+## Desarrollo
 * Para comenzar con esta fase se necesitó de implementar 15 módulos individuales, el Top Level en el que se instanciaron todos y el TestBench para comprobar la simulación, iniciamos con la memoria de instrucciones, la cual es un módulo con una entrada y una salida, un registro que va de los 32 bits a 0 y de 0 a 400 bits de ancho de palabra, a su vez, esta memoria fue precargada con un archivo .txt, y una concatenación de la salida a la memoria precargada con los datos de la entrada. 
 (En la imagen 1). 
 
@@ -52,18 +52,18 @@ salidas de 1 bit y 1 salida de 3 bits, donde solo tienen un bit activo a la sali
 * Nuestro último modulo es el DataPath, donde dentro de este se instancian todos los módulos anteriores con cables, esperando que el módulo se corra de manera que abarque todas nuestras operaciones de tipo R guardando los datos en el banco de registros, en las direcciones especificadas por el profesor. (de la Imagen 14 a la 
 14.4).  
 
-### Error en el .txt
+## Error en el .txt
 Después de una revisión de los datos precargados, corregimos códigos en los Funct de las operaciones lógicas, tomando referencia el libro que nos proporciona el profesor. 
 ## Resultados
 ### Memoria de instrucciones
-![Memoria de instrucciones](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Memoria%20de%20instrucciones.png)
+
 ### Banco de registros
-![Banco de registros](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Banco%20de%20registros.png)
+
 # Diagrama del sistema
 ![Diagrama](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Diagrama_proyecto_f_1.jpg)
-# Referencias
+## Referencias
 * Patterson, D. A., & Hennessy, J. L. (2020). Computer Organization and Design MIPS Edition: The Hardware/Software Interface. Morgan Kaufmann.
-# Conclusiones
+## Conclusiones
 ### En mi conclusión: (Roberto)
 * En resumidas cuentas, esta actividad está basada en poder dar o implementar por ciertos tiempos de reloj transmita una ejecución a la unidad encargada de hacer la administración de instrucciones para poder implementar una reacción de operaciones dentro de la unidad encargada de hacer las operaciones, lo cual esto es almacenado en un módulo de registros de datos y después de ello esto se almacena en un módulo de instrucciones.
 ### En mi conclusión: (José)
@@ -88,113 +88,46 @@ Se hace lo mismo en la posición 1ª y 3ª para seguir eliminando términos de x
 A continuación, se eliminará la posición 2ª y 3ª para poder hacer reducción y eliminar los términos de y. 
 Y siendo así, tendremos la equivalencia escalonada. Y por último encontrar las soluciones. 
 
-### Pseudocódigo del algoritmo "C"
-1. Método de gauss 
-1. Liberías
-1. Entero main ()
-1. Inicio
-1.       Entero  num, i, j, k, x, y
-1.       Imprimir ("SISTEMA DE ECUACIONES MÉTODO GAUSS")
-1.       Imprimir ("Di cuantas incógnitas tiene: ")
-1.       Leer (num)
-1.       Flotante matriz [num][num+1], recu[1][num+1], incog[num], aux0, aux1, aux2, ayuda
-1.       Imprimir ("Introduce los valores de tu sistema de ecuaciones en la matriz")
-1.       Desde (i=0; i<num; i++)
-1.       Inicio
-1.             Desde (j=0; j<num+1; j++)
-1.             Inicio
-1.                   Imprimir (i+1, j+1)
-1.                   Leer (k)
-1.                   Matriz [i][j] = k
-1.             Fin
-1.        Fin
-1. Fin
-1. Imprimir ("Tu sistema sería el siguiente")
-1. Desde (i=0; i<num; i++)
-1. Inicio
-1.       Desde (j=o; j<num+1; j++)
-1.       Inicio
-1.             Imprimir (matriz [i][j])
-1.       Fin
-1. Fin
-1. Desde (i=0; i<num; i++)
-1. Inicio
-1.       Aux1 = matriz[i][i]
-1.       Desde (j=0; j<num; j++)
-1.       Inicio
-1.             aux2 = matriz [j][i]
-1.             Desde (k=i; k<num; k++)
-1.             Inicio
-1.                   aux0 = matriz [i][k]
-1.                   recu [0][k] = aux0
-1.                   aux0 = aux0 * aux2 * (-1)
-                     matriz [i][k] = aux0
-                     aux0 = matriz [j][k]
-                     aux0 = aux0 * aux1 * 1
-                     matriz [j][k] = aux0
-               Fin
-               Desde (y=0; y<num+1; y++)
-               Inicio
-                     Aux0 = matriz [i][y] + matriz [j][k]
-                     matriz [j][k] = aux0
-               fin
-               desde (x=i; x<num+1; x++)
-               inicio
-                      aux0 = recu [0][x]
-                      matriz [i][x] = aux0
-               fin
-        fin
-  fin
-  imprimir ("Tu sistema triangulado sería el siguiente")
-  desde (i=0; i<num; i++)
-  inicio
-        desde (j=0; j<num+1; j++)
-          inicio
-                imprimir (matriz [i][j])
-          fin
-  fin
-  k = 1
-  x = 0
-  desde (i=num-1; i>=0; i--)
-  inicio
-         aux0 = matriz [i][i]
-         aux1 = matriz [i][i+k]
-         si (k == 1)
-         inicio
-               aux2 = aux1 / aux0
-               incog [x] = aux2
-               desde (j=num-1; j>=0; j--)
-               inicio
-                      ayuda = matriz [j][num - k]
-                      ayuda = ayuda * aux2
-                      matriz [j][num-k] = ayuda
-               fin
-               k++
-               x++
-  fin
-  si no
-  inicio
-         desde (y=i; y<num; y++)
-         inicio
-               ayuda = matriz [i][y]
-               aux1 = aux1 - ayuda
-         fin
-         aux2 = aux1 / aux0
-         incog [x] = aux2
-         desde (j=i; j>=0; j--)
-         inicio
-               ayuda = matriz [j][num-k]
-               ayuda = ayuda * axu2
-               matriz [j][num-k] = ayuda
-        fin
-        k++
-        x++
-     fin
-  fin
-  imprimir ("Tus incógnitas son: ")
-  desde (i=0; i<num; i++)
-  inicio
-        imprimir (i+1, incog [num-i-1])
-  fin
-  regresar (0)
+## Objetivo
+* La segunda fase del proyecto este vasado en implementar varios módulos más, los cuales estos módulos son llamados buses, los cuales estos módulos están implementados con una entrada de reloj. Además de esto se implementarán dentro de un módulo de instrucciones se ajustará para poder trabajar las instrucciones de tipo I. 
+
+## Desarrollo
+* Al momento de implementar la segunda fase del proyecto partimos de la primera parte del módulo, teniendo en base los 15 módulos ya elaborados, ya teniendo estos módulos unidos se comenzarán a implementar una unión entre los módulos de buses que se crearon en esta parte del código, tomaremos de referencia la imagen 19 para poder dar referencia de los distintos módulos a implementar. 
+
+* Comenzamos por implementar los nuevos módulos, los cuales corresponden a los Buffers, en los cuales tienen ciertas entradas y sus respectivas salidas, llevan un bloque, el cual corresponde a un “Always” que simplemente establece que todo lo que entra sale, sin tener ninguna modificación. (Imagen 20). 
+
+* Después fue implementar el Buffer2, en total serán 4 Buffers, los cuales cambian solo en las entradas y salidas.  Buffer2 (imagen 20 y 20.1), Buffer3 (Imagen 21), Buffer4 (Imagen 22). 
+
+* En la Unidad de Control se implementaron las nuevas instrucciones de tipo I, se tomaron bases del libro con respecto a la distribución de los bits para entrada de OP, las instrucciones son (Beq, Sw, Lw, Addi, Ori, Slti y la Andi). (Imagen 23, 23.1 y 23.2). 
+
+* Enseguida de modificar la Unidad de Control, pase a la ALU Control, en la cual se agregó un nuevo case para las operaciones de tipo I. (Imagen 24 y 24.1). 
+
+* Referente al Banco de Registros, solamente se cambió el archivo de la fase 1, por el referente a la fase 2, el cual contiene las nuevas instrucciones de tipo I. (Imagen 25). 
+
+* Como ultimas partes fue la implementación de “Procesador” en el cual se hizo la implementación para los nuevos buffers y el acomodo de dichos cables. (Imagen 26, imagen 26.1, imgen26.2, imagen 26.3, imagen 26.4). 
+
+* Como última parte se hizo un TestBench, para no estar ejecutando directamente del procesador y que se haga de manera autónoma. (Imagen 27). 
+
+## Error en el .txt
+* Después de una revisión de los datos precargados, corregimos códigos en los correspondientes a una función, la cual es la Sw, que marcaba mal. 
+
+## Resultados
+## Repartición de bits de la UC:
+## Memory List:
+## Banco de Registro:
+
+## Conclusiones
+### En mi conclusión: (Martín)
+* Esta fase nos dio demasiados problemas, tuvimos reuniones varias de extensas horas para intentar debuguear el código y todos fueron sin el 100% de éxito, hasta el momento, la fase más complicada y con la que menos contento me quedo con lo obtenido. 
+
+### En mi conclusión: (Hugo)
+* En esta etapa tuve varios problemas, los cuales fueron en cuestión de implementar las nuevas instrucciones que son correspondientes al tipo I, a pesar de que se hicieron muchos cambios respectos a los módulos, solo conseguimos ejecutar una sola función, a pesar de pedir ayuda con varias personas, siguieron saliendo los mismos problemas. 
+
+### En mi conclusión: (José)
+* Esta fase nos ha dado muchas dificultades, los ciclos de reloj que se usan para las instrucciones cambian por el uso de los buffers, esto provocó que nuestra practica no funcionara de la manera deseada.
+
+### En mi conclusión: (Roberto)
+* En mi conclusión está basada en las distintas instrucciones de tipo i y de tipo r, siendo que estas mismas instrucciones al momento de implementarlo no fueron adaptadas de manera adecuada, provocando que varios de los resultados no salgan adecuadamente, pero esto se logró implementar más conocimiento sobre los errores. 
+
+
 
