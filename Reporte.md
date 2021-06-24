@@ -186,11 +186,11 @@ I.
 
 ## Referencias
 * AprendeAProgramar. (s.f.). Obtenido de
-https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=938:ejerciciosde-programacion-en-c-paso-de-pseudocodigo-a-codigo-bucles-condiciones-arregloscu00539f&catid=82&Itemid=210
+https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=938:ejerciciosde-programacion-en-c-paso-de-pseudocodigo-a-codigo-bucles-condiciones-arregloscu00539f&catid=82&Itemid=210 
 
-* Aquitectura MIPS. (s.f.). Obtenido de 
-http://www.fdi.ucm.es/profesor/jjruz/ec-is/temas/Tema%205%20%20Repaso%20ruta%20de%20datos.pdf 
-
+* Aquitectura MIPS. (s.f.). Obtenido de
+http://www.fdi.ucm.es/profesor/jjruz/ec-is/temas/Tema%205%20%20Repaso%20ruta%20de%20datos.pdf
+ 
 * MetodoGaus. (s.f.). Obtenido de 
 http://recursostic.educacion.es/descartes/web/materiales_didacticos/sistemas_de_ecuaciones_lineales_2bcnt/metodo_de_gauss.htm
  
