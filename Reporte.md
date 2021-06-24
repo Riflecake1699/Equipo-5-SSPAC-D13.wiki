@@ -53,7 +53,7 @@ salidas de 1 bit y 1 salida de 3 bits, donde solo tienen un bit activo a la sali
 14.4).  
 
 ### Error en el .txt
-
+Después de una revisión de los datos precargados, corregimos códigos en los Funct de las operaciones lógicas, tomando referencia el libro que nos proporciona el profesor. 
 ## Resultados
 ### Memoria de instrucciones
 ![Memoria de instrucciones](https://github.com/Riflecake1699/Equipo-5-SSPAC-D13/blob/main/Memoria%20de%20instrucciones.png)
@@ -64,7 +64,73 @@ salidas de 1 bit y 1 salida de 3 bits, donde solo tienen un bit activo a la sali
 # Referencias
 * Patterson, D. A., & Hennessy, J. L. (2020). Computer Organization and Design MIPS Edition: The Hardware/Software Interface. Morgan Kaufmann.
 # Conclusiones
-* En mi conclusión: (Roberto)
-En resumidas cuentas, esta actividad está basada en poder dar o implementar por ciertos tiempos de reloj transmita una ejecución a la unidad encargada de hacer la administración de instrucciones para poder implementar una reacción de operaciones dentro de la unidad encargada de hacer las operaciones, lo cual esto es almacenado en un módulo de registros de datos y después de ello esto se almacena en un módulo de instrucciones.
-* En mi conclusión: (José)
-Esta fase del proyecto nos acerca a algo cercano a lo que es una arquitectura de procesador MIPS, cada vez está más cerca el final de la materia y se nota en la complejidad del trabajo. La actividad tuvo un grado de dificultad moderada, no maneje bien mi tiempo para realizarla y creo que se pudo realizar en mejor tiempo.
+### En mi conclusión: (Roberto)
+* En resumidas cuentas, esta actividad está basada en poder dar o implementar por ciertos tiempos de reloj transmita una ejecución a la unidad encargada de hacer la administración de instrucciones para poder implementar una reacción de operaciones dentro de la unidad encargada de hacer las operaciones, lo cual esto es almacenado en un módulo de registros de datos y después de ello esto se almacena en un módulo de instrucciones.
+### En mi conclusión: (José)
+* Esta fase del proyecto nos acerca a algo cercano a lo que es una arquitectura de procesador MIPS, cada vez está más cerca el final de la materia y se nota en la complejidad del trabajo. La actividad tuvo un grado de dificultad moderada, no maneje bien mi tiempo para realizarla y creo que se pudo realizar en mejor tiempo.
+### En mi conclusión: (Hugo)
+* Esta actividad fue muy pesada, con respecto al código, surgieron muchas dudas, y lo más enredoso fue cuando se realizó el módulo donde se tiene que instanciar todo, porque como incluye muchos cables, fue un caos para organizar y saber si estaban completamente bien, todo esto surge desde el TestBench, paso una cosa curiosa con respecto a un módulo, porque solamente se cambió el nombre de la salida y funciono, pero de ahí en más… El resto fue un poco “sencillo”. 
+### En mi conclusión: (Martin)
+* He tenido bastantes complicaciones con la simulación de los módulos, ya que, si dan valores, pero no los correctos o no hacen las operaciones, solo dejan los datos de los .txt precargados y ya no dan su función, también se me complico un poco entender la concatenación para los nuevos módulos y con la estructura de ellos, pero al final se logró. (La salida de mis sumadores no funcionaba por el nombre, cuando se lo cambie funciono). 
+
+# Fase 2 del Proyecto
+## Introducción:
+* Los tipos de instrucciones son de transferencia de datos, salto condicionales e instrucciones de operaciones inmediatos. (Imagen 16).
+Podremos ver lo que son las operaciones de transferencia muy comunes, la de carga y almacenamiento de una palabra. 
+Los 16 bits de dirección significan que una instrucción de carga puede alargar cualquier palabra dentro de la región entre 215 0 32768 bytes de la dirección del registro rs, como también existen otras atracciones de trasferencia las cuales se llaman load upper inmediata, lui, que sirve para almacenar 16 bits de la parte alta de una constante de un registro.  
+Instrucciones de salto condicional, se puede colocar de manera beq como también bne, estas instrucciones son iguales a la if, si no se cumple se implementará lo que sigue, ejemplo que es ir a la sentencia de la etiqueta L1 si el valor de rs no es igual al valor de rt, y de la otra manera solo cambiaria en vez de “no es igual” “es igual a”. ejemplo de la estructura de ambas instrucciones(Imagen 18).
+
+### Parte Teórica del algoritmo
+*  En este parte se implementó la teoría del código para poder implementar el método de gauss para resolver ecuaciones, es decir que el método de Gauss consiste en trasformar un sistema de ecuaciones en otro sistema pero que este misma se pueda visualizar que esta escalonada, esto se basa en ir eliminando las ecuaciones dependientes. 
+Pero antes de eso es necesario determinar si ambos miembros de una ecuación de sistema se le suma o se le resta la misma expresión siendo así que el sistema es equivalente. El método de Gauss consiste en utilizar el método de reducción de tal manera que cada ecuación tengamos una incógnita menos que en la ecuación siguiente. 
+Colocamos como primera ecuación la que este con el coeficiente 1 o -1 en x. Se hará la reducción con la posición 1ª y la 2ª, y esto nos dará la eliminación de los términos lo cual ser de la posición 2ª del término x. 
+Se hace lo mismo en la posición 1ª y 3ª para seguir eliminando términos de x. 
+A continuación, se eliminará la posición 2ª y 3ª para poder hacer reducción y eliminar los términos de y. 
+Y siendo así, tendremos la equivalencia escalonada. Y por último encontrar las soluciones. 
+
+### Pseudocódigo del algoritmo "C"
+* Método de gauss 
+librerías entero main () 
+inicio  entero num, i, j, k, x, y 
+        imprimir (“SISTEMA DE ECUACIONES MÉTODO GAUSS”) 
+        imprimir (“Di cuantas incógnitas tiene: ”)         
+        leer (num) 
+        flotante matriz [num][num+1],recu [1][num+1], incog[num], aux0, aux1, aux2,  ayuda 
+         imprimir (“Introduce los valores de tu sistema de ecuaciones en la matriz”)          desde (i=0;i<num;i++) 
+         inicio 
+                 desde (j=0; j<num+1; j++)                  inicio                          imprimir (i+1, j+1)                          leer (k)                          matriz [i][j] = k                  fin fin 
+imprimir (“Tu sistema seria el siguiente”) 
+desde (i=0;i<num;i++) inicio 
+        desde (j=0;j<num+1;j++) 
+        inicio                 imprimir (matriz [i][j])         fin fin 
+ 
+desde (i=0;i<num-1;i++) inicio         aux1 = matriz[i][i] 
+        desde (j=i+1;j<num;j++) 
+        inicio                 aux2 = matriz [j][i]                 desde (k=i;k<num+1;k++) 
+                inicio                         aux0= matriz [i][k]                         recu [0][k] = aux0                         aux0 =aux0*aux2*(-1)                         matriz [i][k] = aux0                         aux0 = matriz [j][k]                         aux0 = aux0*aux1*1                         matriz [j][k] = aux0 
+                 fin 
+                 desde (y=0;y<num+1;y++) 
+                 inicio 
+                          aux0 = matriz [i][y] + matriz [j][k]                           matriz [j][k] = aux0 
+                  fin 
+                  desde(x=i;x<num+1;x++) 
+                  inicio                           aux0 = recu [0][x]                             matriz [i][x] = aux0                    fin          fin fin 
+imprimir (“Tu sistema triangulado sería el siguiente”) desde (i=0;i<num;i++) inicio         desde (j=0;j<num+1;j++) 
+        inicio                 imprimir (matriz [i][j]) 
+        fin fin 
+k=1 x=0 desde(i=num-1;i>=0;i--) inicio          aux0 = matriz [i][i]          aux1 =matriz [i][i+k]          si (k==1) 
+         inicio                  aux2 = aux1/aux0                  incog [x] = aux2 
+ 
+                   desde (j=num-1;j>=0;j--)                    inicio 
+                           ayuda = matriz [j][num - k]                            ayuda = ayuda * aux2 
+                           matriz [j][num-k] = ayuda                     fin                     k++                     x++ fin si no  inicio         desde (y=i;y<num;y++) 
+        inicio                  ayuda = matriz [i][y] 
+                aux1 = aux1-ayuda 
+         fin 
+         aux2 = aux1/aux0          incog[x] = aux2          desde (j=i;j>=0;j--)          inicio 
+                 ayuda = matriz [j][num-k]                  ayuda = ayuda*aux2 
+                 matriz [j][num-k] = ayuda 
+          fin           k++           x++   fin fin imprimir (“Tus incógnitas son: ”) desde (i=0;i<num;i++) inicio 
+        imprimir (i+1, incog [num-i-1]) fin 
+regresar (0) 
+
